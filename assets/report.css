@@ -1,0 +1,142 @@
+/* =====================================================================
+   TraeWork · 旅途站点共享样式表  report.css
+   结构：所有旅途页面 index.html 复用本样式表。
+   主题：通过页面内 `:root` 覆盖变量即可换肤（每个旅途可有自己的配色）。
+   ===================================================================== */
+:root{
+  --bg:#f7f2e8;
+  --bg2:#fffcf5;
+  --ink:#2e281f;
+  --muted:#807565;
+  --rule:#e5dcc9;
+  --accent:#b8542a;
+  --accent2:#176b6a;
+  --gold:#c8912a;
+  --ok:#3c7a4e;
+  --warn:#a86a1b;
+  --bad:#b03a2e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei","微软雅黑",system-ui,sans-serif;
+  font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+@font-face{font-family:"Brico";src:url("../../assets/fonts/BricolageGrotesque-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Brico";src:url("../../assets/fonts/BricolageGrotesque-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+.num{font-family:"Brico",sans-serif;letter-spacing:.01em}
+
+/* Top nav */
+header.top{position:sticky;top:0;z-index:50;background:rgba(247,242,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav.wrap{max-width:1060px;margin:0 auto;padding:.55rem 1.2rem;display:flex;align-items:center;gap:.4rem;overflow-x:auto}
+nav.wrap .brand{font-family:"Brico",sans-serif;font-weight:700;color:var(--accent);white-space:nowrap;margin-right:.6rem;font-size:.95rem}
+nav.wrap a{color:var(--muted);text-decoration:none;font-size:.85rem;white-space:nowrap;padding:.15rem .5rem;border-radius:6px}
+nav.wrap a:hover{color:var(--accent);background:var(--bg2)}
+
+.container{max-width:1060px;margin:0 auto;padding:0 1.2rem}
+
+/* Hero */
+.hero{position:relative;margin-bottom:2rem}
+.hero .inner{position:relative;max-width:1060px;margin:0 auto}
+.hero img{display:block;width:100%;height:auto;max-height:460px;object-fit:cover;border-radius:16px}
+.hero .overlay{position:absolute;inset:0;border-radius:16px;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem}
+.hero h1{margin:0 0 .4rem;color:#fff;font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.25;font-weight:800}
+.hero p.sub{margin:0;color:#f7ecd9;font-size:clamp(.9rem,2.4vw,1.05rem);max-width:600px}
+.hero .kicker{color:var(--gold);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:.35rem}
+
+/* KPI strip */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1rem 0 2.2rem}
+.kpi{background:var(--bg2);border:1px solid var(--rule);border-radius:12px;padding:.9rem .95rem;text-align:center}
+.kpi b{display:block;font-family:"Brico",sans-serif;font-size:1.35rem;color:var(--accent)}
+.kpi span{font-size:.78rem;color:var(--muted)}
+
+/* Sections */
+section{padding:2.2rem 0 1rem}
+h2.ch{display:flex;align-items:baseline;gap:.7rem;font-size:1.5rem;margin:0 0 1.1rem}
+h2.ch .no{font-family:"Brico",sans-serif;color:var(--accent);font-size:1.9rem;line-height:1}
+h2.ch:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--accent),transparent);margin-left:.4rem}
+h3{font-size:1.1rem;margin:1.6rem 0 .6rem;color:var(--accent)}
+h4{font-size:.98rem;margin:1.1rem 0 .4rem}
+p{margin:.5rem 0}
+ul.dots{margin:.4rem 0 .5rem;padding-left:1.2rem}
+ul.dots li{margin:.28rem 0}
+b,strong{color:var(--ink)}
+mark.k{background:none;color:var(--accent);font-weight:700}
+.lead{color:var(--muted);font-size:.95rem}
+
+/* Callouts */
+.alert{border-radius:10px;padding:.85rem 1rem;margin:1rem 0;border:1px solid;font-size:.93rem}
+.alert.warn{background:#fdf3e3;border-color:#e6c98f;color:var(--warn)}
+.alert.danger{background:#fbeae6;border-color:#efc3bb;color:var(--bad)}
+.alert.ok{background:#eaf4ec;border-color:#c2ddca;color:var(--ok)}
+.alert.info{background:#eaf4f4;border-color:#bfdddd;color:var(--accent2)}
+.alert b{color:inherit}
+.alert.ok b,.alert.info b{color:var(--accent2)}
+.alert.warn b{color:var(--warn)}
+.alert.danger b{color:var(--bad)}
+
+/* Cards */
+.grid{display:grid;gap:1rem}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--bg2);border:1px solid var(--rule);border-radius:12px;padding:1rem 1.05rem}
+.card h4{margin:.2rem 0 .4rem}
+.card .tag{display:inline-block;font-size:.72rem;padding:.05rem .5rem;border-radius:20px;border:1px solid var(--rule);color:var(--muted);margin-right:.3rem}
+
+/* Figures */
+.diagram{margin:1.4rem 0;text-align:center}
+.diagram figcaption,.chart-figure figcaption{font-size:.82rem;color:var(--muted);margin-top:.5rem}
+.chart-figure{margin:1.5rem 0}
+
+/* Tables */
+.table-wrap{overflow:auto;max-height:620px;border:1px solid var(--rule);border-radius:12px;margin:1rem 0;background:var(--bg2)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:720px}
+thead th{background:var(--accent);color:#fff;text-align:left;padding:.6rem .7rem;position:sticky;top:0;font-weight:700;white-space:nowrap}
+tbody td{padding:.6rem .7rem;border-top:1px solid var(--rule);vertical-align:top}
+tbody tr:nth-child(even){background:#faf6ec}
+.mileage{font-family:"Brico",sans-serif;color:var(--accent2);font-weight:700;white-space:nowrap}
+
+/* Day cards */
+.day{background:var(--bg2);border:1px solid var(--rule);border-radius:14px;padding:1.1rem 1.15rem;margin:1.1rem 0}
+.day .head{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;border-bottom:2px solid var(--accent);padding-bottom:.55rem;margin-bottom:.7rem}
+.day .date{font-family:"Brico",sans-serif;font-weight:700;color:var(--accent);font-size:1.05rem}
+.day .route{font-weight:800;font-size:1.02rem}
+.day .meta{font-size:.8rem;color:var(--muted)}
+.drow p{margin:.3rem 0}
+.drow b{color:var(--accent)}
+.drow .w{margin:.55rem 0 0}
+.drow ul.dots{margin-top:.2rem}
+
+/* Checklist */
+ul.check{list-style:none;padding-left:0;margin:.4rem 0}
+ul.check li{list-style:none;position:relative;padding-left:1.4rem;margin:.4rem 0}
+ul.check li:before{content:"☐";position:absolute;left:0;color:var(--accent);font-weight:700}
+
+/* Budget table highlight */
+.tot td{font-weight:800;color:var(--ink);background:#f6ead8}
+
+/* Footer / sources */
+footer{background:#f0e9da;border-top:1px solid var(--rule);margin-top:2.4rem;padding:2rem 0 3rem}
+footer .sources ol{padding-left:1.2rem;font-size:.85rem;color:var(--muted)}
+footer .sources li{margin-bottom:.5rem;overflow-wrap:break-word;word-break:break-all}
+footer .sources .src-title{color:var(--ink);word-break:normal}
+footer .sources .src-url{display:block;margin-top:.15rem;font-size:.82rem;color:var(--accent);word-break:break-all}
+sup a{color:var(--accent);text-decoration:none;font-size:.72em;font-weight:700}
+sup a:hover{text-decoration:underline}
+.disclaimer{font-size:.78rem;color:var(--muted);margin-top:1.2rem}
+
+/* Back link on trip pages */
+.backlink{display:inline-block;margin:.4rem 0 .8rem;color:var(--accent);text-decoration:none;font-size:.85rem;font-weight:600}
+.backlink:hover{text-decoration:underline}
+
+/* Responsive */
+@media(max-width:768px){
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .grid.g3,.grid.g2{grid-template-columns:1fr}
+  body{font-size:15px}
+}
+@media print{
+  header.top,nav{display:none}
+  section{page-break-inside:auto}
+}

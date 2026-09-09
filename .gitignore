@@ -1,0 +1,9 @@
+# 本地/临时文件
+.vercel/          # Vercel 本地缓存与输出
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+.tmp*
