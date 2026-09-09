@@ -78,6 +78,29 @@ python -m http.server 8900
 
 之后每次 `git push`，Vercel 都会自动重新部署。
 
+## 部署到 华为云 OBS（国内直连，推荐国内访问）
+
+>`vercel.app` 从中国大陆访问常超时，国内查看可选本方式。纯静态站点，用 OBS 的"静态网站托管"即可，无需备案自定义域名（先走华为默认域名）。
+
+1. **建桶**：登录[华为云控制台](https://console.huaweicloud.com) → 对象存储 OBS → 创建桶。区域选离你最近的（深圳用户可选**华南-广州 cn-south-1**），桶名全局唯一（如 `trip-archive-2026`），存储类别**标准存储**。
+2. **做权限**：桶 → 访问权限控制 → 桶策略 → 创建 → 用"**公共读**"模板，保存（匿名可读，网站才能被公开访问）。
+3. **开静态网站托管**：桶 → 基础配置 → 静态网站托管 → 打开开关，托管模式"配置到当前桶"，**默认首页填 `index.html`**，404 页填 `404.html`（本项目已提供）。
+4. **拿 AK/SK**：右上角用户名 → 我的凭证 → 访问密钥 → 新建（仅首次展示 SK，及时保存）。
+5. **上传**：安装 [obsutil](https://support.huaweicloud.com/utiltg-obs/obs_11_0003.html)（Windows x64）并加入 PATH，然后运行本项目提供的脚本：
+
+```powershell
+# 先试运行（不真正改动，核对差异）
+.\deploy-obs.ps1 -AK <你的AccessKey> -SK <你的SecretKey> -Bucket trip-archive-2026 -DryRun
+# 正式上传
+.\deploy-obs.ps1 -AK <你的AccessKey> -SK <你的SecretKey> -Bucket trip-archive-2026
+```
+
+6. **访问地址**（配置生效约 2 分钟内）：
+   `https://trip-archive-2026.obs-website.cn-south-1.myhuaweicloud.com`
+   之后每次更新内容，重跑一次上面的正式上传命令即可（脚本会增量同步，并清理桶中已删除文件）。
+
+> 绑定自定义域名时只需把域名 CNAME 到 OBS，再在 OBS"自定义域名"里配置访问入口即可（域名需 ICP 备案）。
+
 ## 说明
 
 - 全部为静态文件，无后端、无构建依赖；部署即文件上传。
