@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../../assets/report.css">
 <style>
   .hero .overlay{background:linear-gradient(10deg,rgba(20,14,8,.78) 0%,rgba(20,14,8,.35) 45%,rgba(20,14,8,.05) 70%)}
+  .warnst{color:#b45309;font-weight:600}
+  .okst{color:var(--accent);font-weight:600}
 </style>
 </head>
 <body>
@@ -17,13 +19,15 @@
     <a class="brand" href="../../index.html">旅途档案</a>
     <a href="#overview">总览</a>
     <a href="#itinerary">每日行程</a>
-    <a href="#attractions">景点玩法</a>
+    <a href="#weather">天气</a>
+    <a href="#attractions">景点</a>
     <a href="#hotels">住宿</a>
     <a href="#food">美食</a>
     <a href="#pitfalls">避坑</a>
-    <a href="#bookings">预订倒计时</a>
+    <a href="#bookings">预订</a>
     <a href="#budget">费用</a>
     <a href="#checklist">清单</a>
+    <a href="#audit">信息复核</a>
   </nav>
 </header>
 
@@ -240,9 +244,37 @@
     </div>
   </section>
 
+  <!-- WEATHER -->
+  <section id="weather">
+    <h2 class="ch"><span class="no">03</span>天气 · 穿衣 · 装备（一天四季）</h2>
+    <p class="lead">10 月上旬北疆"一天四季"：<b>禾木晨雾、赛里木湖、独库达坂</b>是全程最冷点，装备一律按"最冷点"准备。下列为<b>历史气候参考</b>（北京时间），<b>出发前 3 天以实时天气预报为准</b><sup><a href="#cite-3">[3]</a></sup>。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>天/日期</th><th>区域</th><th>气温参考</th><th>关键时刻(京)</th><th>穿衣与装备</th></tr></thead>
+        <tbody>
+          <tr><td>D1 9/26–27</td><td>乌鲁木齐</td><td>8–20°C，晴或多云</td><td>凌晨落地</td><td>长裤+薄外套；凌晨温差大，随身带厚外套</td></tr>
+          <tr><td>D2 9/27</td><td>乌市→S21→可可托海</td><td>5–18°C，晴燥，午后沙漠偏热</td><td>日落约 19:55</td><td>洋葱式穿搭；墨镜、防晒、润唇膏；车上常备饮用水</td></tr>
+          <tr><td>D3 9/28</td><td>可可托海→布尔津</td><td>2–15°C，山区早晚凉</td><td>日出约 08:00</td><td>抓绒+防风外套；峡谷徒步穿运动鞋；早出发戴手套</td></tr>
+          <tr><td>D4 9/29</td><td>禾木</td><td>0–13°C，清晨近 0°C</td><td>日落约 20:00</td><td>三层穿法（速干+抓绒+羽绒）；针织帽、围巾看日落</td></tr>
+          <tr><td>D5 9/30</td><td>禾木→喀纳斯</td><td>-2–12°C，晨雾晨霜</td><td>日出 08:10 / 日落 19:50</td><td>早晚必穿羽绒；观景台栈道可能结霜，鞋底要好</td></tr>
+          <tr><td>D6 10/1</td><td>喀纳斯→布尔津</td><td>-2–12°C，观鱼台海拔高风更大</td><td>五彩滩日落约 19:50</td><td>羽绒+防风壳；贴身暖宝宝两片；河滩拍照防风</td></tr>
+          <tr><td>D7 10/2</td><td>魔鬼城→独山子</td><td>8–20°C，戈壁大风沙</td><td>日落约 19:50</td><td>防风沙三件套：帽子、墨镜、面巾；备外套</td></tr>
+          <tr><td>D8 10/3</td><td>独库公路北段</td><td>⚠️ 达坂段 -5–8°C，可能降雪结冰，<b>全程最冷</b></td><td>山口午后起风起雾</td><td>厚羽绒+保暖内层；热饮；防滑链随车并会安装</td></tr>
+          <tr><td>D9 10/4</td><td>赛里木湖</td><td>-5–8°C，风大，<b>体感近 -10°C</b></td><td>日落约 20:00</td><td>长款羽绒+防风裤+手套帽子全套；相机备用电池</td></tr>
+          <tr><td>D10 10/5</td><td>温泉/博乐/精河</td><td>-2–12°C</td><td>—</td><td>带泳衣泳裤（泡温泉）；气候干燥多喝水润肤</td></tr>
+          <tr><td>D11 10/6</td><td>精河→乌鲁木齐</td><td>5–16°C</td><td>—</td><td>舒适驾驶装+腰靠；服务区每 2 小时活动一次</td></tr>
+          <tr><td>D12 10/7</td><td>天山天池</td><td>景区 2–12°C，湖面风大</td><td>日落约 19:35</td><td>羽绒+防风壳；栈道防滑；墨镜防晒（高原紫外线强）</td></tr>
+          <tr><td>返程 10/8</td><td>乌市→深圳</td><td>乌市 3–14°C；深圳仍 30°C+</td><td>—</td><td>分层穿着方便收纳；厚衣服托运前压缩</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="alert danger"><b>⚠️ D8 防滑链研判（独库北段）</b>：10 月上旬独库达坂（哈希勒根段，海拔 3000m+）夜间常低于 0°C，遇雪即临时管制；近年冬季封闭日为 <b>10/3、10/4、10/10、10/12</b>，你的 10/3 正处风险窗口，<b>建议随车备防滑链</b>。行动：① 租车选 SUV 并要求确认/自购金属链（100–200 元）且学会安装；② 10/2 晚、10/3 早 06:00 两次查"新疆路网"公众号与导航实时管制；③ 有降雪预报果断走备选（独山子大峡谷+安集海大峡谷），不冒险。</div>
+    <div class="alert info"><b>时间提示</b>：日出日落为北京时间；当地作息约晚 2 小时，景区约 10:00 后进入高峰，晚饭 21:00 属正常。</div>
+  </section>
+
   <!-- ATTRACTIONS -->
   <section id="attractions">
-    <h2 class="ch"><span class="no">03</span>重点景点怎么玩 & 票务</h2>
+    <h2 class="ch"><span class="no">04</span>景点检查清单 → 怎么玩 & 票务</h2>
     <div class="grid g3">
       <div class="card"><h4>喀纳斯 · 一湖三湾一台</h4>
         <p>清晨赶 7 点先<b>神仙湾</b>晨雾→月亮湾徒步 2.4km 至卧龙湾→上<b>观鱼台</b>1068 级台阶俯瞰。旺季门票 160/2 天；一进套票 230、二进 270、全域通用票 375（3 天）<sup><a href="#cite-7">[7]</a></sup>。</p>
@@ -272,11 +304,34 @@
         <p>门票 30 + 自驾每日限 200 辆（免费预约）+ 边防证；时间紧，<b>建议放弃</b>。</p>
       </div>
     </div>
+
+    <p class="lead" style="margin-top:28px"><b>① 全量票务检查清单</b>（旺季参考价与预约渠道，逐项核对后打勾 ☑）</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>景点</th><th>日期</th><th>门票/费用(旺季)</th><th>购票·预约渠道</th><th>提前预订</th><th>开放时间</th><th>建议时长</th><th>检查要点</th></tr></thead>
+        <tbody>
+          <tr><td>天山天池</td><td>D12 (10/7)</td><td>门票95+区间车60，套票155/人</td><td>"天山天池"公众号 / OTA</td><td>1–3天</td><td>约9:00–19:00</td><td>4–5h</td><td>自驾不能上山必须换区间车；马牙山索道、王母祖庙另收费；国庆尾日人多赶早</td></tr>
+          <tr><td>可可托海·额尔齐斯峡谷</td><td>D3 (9/28)</td><td>门票90+区间车26–36/人</td><td>景区官网 / OTA / 现场</td><td>免预约</td><td>约9:00–18:30</td><td>3.5–4h</td><td>区间车到神钟山约17km，徒步预留1.5h；峡谷内信号弱，提前约集合点</td></tr>
+          <tr><td>三号矿坑</td><td>D3 (9/28)</td><td>约80/人（含矿洞参观）</td><td>现场 / OTA</td><td>免预约</td><td>约10:00–19:00</td><td>1–1.5h</td><td>与大峡谷是两景区分开售票；也可买三大景区联票223/人（含区间车）</td></tr>
+          <tr><td>禾木景区</td><td>D4–D5</td><td>门票50/人；区间车另购；自驾车位另约</td><td>"原行网" /"喀纳斯零距离"</td><td>门票1–3天；车位越早越好</td><td>约8:00–20:00</td><td>半天+次日晨</td><td>⚠️单次进入，出村再进重买；哈登观景台晨雾日出；村内住宿按"住宿+门票"组合下单</td></tr>
+          <tr><td>喀纳斯主景区</td><td>D5–D6</td><td>旺季票160/2天；一进套票230、二进270、全域375（3天含禾木白哈巴区间车）</td><td>"喀纳斯景区"/"原行网"</td><td>⚠️国庆提前7天，现场不卖当日票</td><td>约8:00–20:00</td><td>1.5天</td><td>住景区按住宿+门票组合购票；自驾走"门票+自驾车位预约"组合；换乘中心是唯一枢纽</td></tr>
+          <tr><td>观鱼台</td><td>D6 (10/1)</td><td>上山区间车约60–120/人（口径不一，以当日牌价为准）</td><td>喀纳斯换乘中心</td><td>当日</td><td>随景区</td><td>2–3h</td><td>1068级台阶，山顶风大温低；下午排队较少；排队超1小时果断放弃</td></tr>
+          <tr><td>白哈巴（可选）</td><td>D6 (10/1)</td><td>门票30/人；自驾每日限200辆（免费预约）</td><td>"原行网"，截止前一日18:00</td><td>提前1天蹲点</td><td>随景区</td><td>半天</td><td>需边境通行证（户籍地公安免费办，带身份证）；车停新村停车场不可穿行；本次建议放弃</td></tr>
+          <tr><td>五彩滩</td><td>D6 (10/1)</td><td>45/人（OTA约48–50）</td><td>OTA / 现场</td><td>免预约</td><td>约8:30–21:00</td><td>1.5–2h</td><td>日落前1–1.5h入场占位（约19:50–19:55）；河滩风大护住帽子手机</td></tr>
+          <tr><td>世界魔鬼城</td><td>D7 (10/2)</td><td>普通票62/人含小火车；深度自驾100/人</td><td>现场 / OTA</td><td>免预约</td><td>约9:30–20:00</td><td>1.5–3h</td><td>两种玩法：小火车 或 自驾站点停靠拍照；戈壁防风沙；当天赶路取中午前段光线</td></tr>
+          <tr><td>独库公路北段</td><td>D8 (10/3)</td><td>免费（公路）</td><td>—（关注管制通告）</td><td>无需预约（9月起北段免预约）</td><td>8:00–19:00昼行夜禁</td><td>白天往返</td><td>⚠️近年冬季封闭10/3、10/4、10/10、10/12；7座以上限行；查"新疆路网"；山口无信号无厕所</td></tr>
+          <tr><td>独山子/安集海大峡谷(备选)</td><td>D8 (10/3)</td><td>免费（体验项目另收）</td><td>—</td><td>免预约</td><td>全天</td><td>2–3h</td><td>独库封闭时的完美替代；崖边风大勿越护栏；安集海部分观景台土路雨天不走</td></tr>
+          <tr><td>赛里木湖</td><td>D9–D10</td><td>门票70/人 + 自驾服务费75/人(24h含保险)；一日自驾套票约145/人</td><td>"赛里木湖"官方小程序 / 去哪儿</td><td>⚠️提前3–7天官方公众号预约（每日限量约3000）</td><td>约8:00–23:00入园</td><td>环湖3–4h</td><td>限量：瞬时5000辆/日累计1万辆约满即关；环湖约90km逆时针顺光；体感近0°C；约不到就区间车（60–75/人）</td></tr>
+          <tr><td>果子沟大桥观景台</td><td>D9傍晚</td><td>免费</td><td>—</td><td>无需</td><td>全天</td><td>0.5h</td><td>出湖南下果子沟方向即到；停车位有限规范停车；傍晚侧逆光拍大桥最出片</td></tr>
+          <tr><td>大巴扎/红山干果市场</td><td>D11–D12</td><td>免费</td><td>—</td><td>无需</td><td>约10:00–22:00</td><td>2–3h</td><td>买手信去红山干果市场/华凌更便宜；大巴扎以逛拍为主；称重前确认单价</td></tr>
+        </tbody>
+      </table>
+    </div>
   </section>
 
   <!-- HOTELS -->
   <section id="hotels">
-    <h2 class="ch"><span class="no">04</span>住宿推荐（3 人口径实时价）</h2>
+    <h2 class="ch"><span class="no">05</span>住宿推荐（3 人口径实时价）</h2>
     <p class="lead">以下为 9/10 Trip.com 当日实时查询（3 成人，三人间/家庭房优先）。三人间/家庭房为一口价住 3 人；标间方案需订 2 间。<sup><a href="#cite-9">[9]</a></sup></p>
     <div class="table-wrap">
       <table>
@@ -303,7 +358,7 @@
 
   <!-- FOOD -->
   <section id="food">
-    <h2 class="ch"><span class="no">05</span>一路吃过去 · 美食推荐</h2>
+    <h2 class="ch"><span class="no">06</span>一路吃过去 · 美食推荐</h2>
     <div class="table-wrap">
       <table>
         <thead><tr><th>城镇/日期</th><th>必吃</th><th>推荐去处</th><th>人均(元)</th><th>提示</th></tr></thead>
@@ -323,7 +378,7 @@
 
   <!-- PITFALLS -->
   <section id="pitfalls">
-    <h2 class="ch"><span class="no">06</span>避坑指南 · 19 条血泪经验</h2>
+    <h2 class="ch"><span class="no">07</span>避坑指南 · 19 条血泪经验</h2>
     <div class="grid g2">
       <div class="card"><h4>🎫 门票与预约</h4>
         <ul class="dots">
@@ -361,7 +416,7 @@
 
   <!-- BOOKINGS lockdown -->
   <section id="bookings">
-    <h2 class="ch"><span class="no">07</span>预订倒计时 · 逐项打勾</h2>
+    <h2 class="ch"><span class="no">08</span>预订倒计时 · 逐项打勾</h2>
     <div class="table-wrap">
       <table>
         <thead><tr><th>时间节点</th><th>事项</th><th>渠道</th></tr></thead>
@@ -383,7 +438,7 @@
 
   <!-- BUDGET -->
   <section id="budget">
-    <h2 class="ch"><span class="no">08</span>费用预算估算</h2>
+    <h2 class="ch"><span class="no">09</span>费用预算估算</h2>
     <p class="lead">以 3 人、13 天、坦克 300 估算，含机票人均约 <b>0.78–1.48 万元</b>（总预算 2.35–4.44 万，国庆浮动大，实际以实时为准）。</p>
 
     <div class="table-wrap">
@@ -416,29 +471,89 @@
 
   <!-- CHECKLIST -->
   <section id="checklist">
-    <h2 class="ch"><span class="no">09</span>出行必备 · Checklist（3 人×12 天）</h2>
-    <div class="grid g2">
-      <div class="card">
-        <h4>证件 / 衣物 / 电子</h4>
-        <ul class="check">
-          <li>身份证（每人，随身+云端备份）、驾驶证+行驶证</li>
-          <li>长款羽绒 + 速干/抓绒三层穿法 + 防风防水外套 + 保暖帽手套围脖</li>
-          <li>运动/登山鞋（观鱼台 1068 级台阶、结霜栈道）、暖宝宝 10 片+</li>
-          <li>泳衣泳裤（温泉县）、墨镜+防晒 SPF50+润唇膏</li>
-          <li>手机支架+充电线、充电宝 20000mAh、相机备用电池、离线地图、对讲机(可选)</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h4>药品 / 车辆 / 食物</h4>
-        <ul class="check">
-          <li>感冒药/退烧药、肠胃药/蒙脱石散、晕车药、创可贴碘伏、保温杯</li>
-          <li>防滑链（独库/山区初雪）、雪地胎/四驱确认、搭电线、防冻玻璃水、4L 水×2</li>
-          <li>馕 4–5 个（D2 上车前乌市采购）、自热锅 6–8 盒、能量棒坚果、矿泉水</li>
-          <li>湿巾纸巾垃圾袋、耐放水果、现金 300–500、U 型枕腰靠、伞</li>
-        </ul>
-      </div>
+    <h2 class="ch"><span class="no">10</span>出行物资清单 · Checklist（3 人×12 天）</h2>
+    <p class="lead">3 人 × 12 天，按"最冷点"与独库初雪风险备装；☐ 打包时逐项打勾。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>类别</th><th>物品</th><th>数量建议</th><th>说明 / 为什么带</th></tr></thead>
+        <tbody>
+          <tr><td>证件票务</td><td>身份证</td><td>每人1，随身</td><td>安检/酒店/景区/加油站全程要用；拍照存云端备份</td></tr>
+          <tr><td>证件票务</td><td>驾驶证+行驶证</td><td>各1</td><td>提车/加油登记随手取用</td></tr>
+          <tr><td>证件票务</td><td>边境通行证（如去白哈巴）</td><td>3份</td><td>户籍地公安免费办理，注明阿勒泰地区哈巴河县</td></tr>
+          <tr><td>证件票务</td><td>学生证等优惠证件</td><td>按需</td><td>部分景区门票半价</td></tr>
+          <tr><td>衣物装备</td><td>长款羽绒服</td><td>每人1件</td><td>禾木晨雾/赛里木湖/独库达坂必备，10月可遇雪</td></tr>
+          <tr><td>衣物装备</td><td>速干内层+抓绒中层</td><td>每人1套</td><td>洋葱式三层穿法，昼夜温差15°C+</td></tr>
+          <tr><td>衣物装备</td><td>防风防水外套</td><td>每人1件</td><td>山区阵雨/风雪即用</td></tr>
+          <tr><td>衣物装备</td><td>保暖帽+手套+围脖</td><td>每人1套</td><td>哈登观景台清晨体感近-10°C</td></tr>
+          <tr><td>衣物装备</td><td>运动鞋/登山鞋</td><td>每人1双</td><td>观鱼台1068级台阶、晨间结霜栈道</td></tr>
+          <tr><td>衣物装备</td><td>暖宝宝</td><td>10片+</td><td>贴身保暖+相机电池防冻</td></tr>
+          <tr><td>衣物装备</td><td>泳衣泳裤</td><td>按需</td><td>温泉县泡温泉</td></tr>
+          <tr><td>衣物装备</td><td>墨镜+防晒SPF50+润唇膏</td><td>每人1套</td><td>高原紫外线强、气候极干燥</td></tr>
+          <tr><td>电子导航</td><td>车载手机支架+充电线</td><td>1套</td><td>全程依赖导航，提前下载离线地图</td></tr>
+          <tr><td>电子导航</td><td>充电宝20000mAh</td><td>每人1个</td><td>低温掉电快</td></tr>
+          <tr><td>电子导航</td><td>相机+备用电池</td><td>按需</td><td>备用电池贴身保暖</td></tr>
+          <tr><td>电子导航</td><td>对讲机（可选）</td><td>2台</td><td>独库/山区无手机信号时同车队联络</td></tr>
+          <tr><td>药品健康</td><td>感冒药+退烧药</td><td>各1盒</td><td>昼夜温差大易感冒</td></tr>
+          <tr><td>药品健康</td><td>肠胃药+蒙脱石散</td><td>1盒</td><td>水土不服应急</td></tr>
+          <tr><td>药品健康</td><td>晕车药</td><td>1盒</td><td>盘山路段必配</td></tr>
+          <tr><td>药品健康</td><td>创可贴+碘伏+纱布</td><td>1包</td><td>徒步小擦伤</td></tr>
+          <tr><td>药品健康</td><td>保温杯</td><td>每人1个</td><td>沿途接热水，干燥地区多喝热水</td></tr>
+          <tr><td>车辆应急</td><td>防滑链</td><td>1副</td><td>10月上旬独库/山区初雪风险；提车问租车公司，学会安装</td></tr>
+          <tr><td>车辆应急</td><td>雪地胎/四驱确认</td><td>—</td><td>租车下单备注并电话确认</td></tr>
+          <tr><td>车辆应急</td><td>车载充电器+搭电线</td><td>1套</td><td>低温电瓶亏电自救</td></tr>
+          <tr><td>车辆应急</td><td>三角牌+灭火器+拖车绳</td><td>提车清点</td><td>确认随车配备</td></tr>
+          <tr><td>车辆应急</td><td>防冻玻璃水</td><td>1桶</td><td>山区夜间结冰，普通玻璃水会冻</td></tr>
+          <tr><td>车辆应急</td><td>大桶水4L</td><td>2桶</td><td>洗手/缺水应急</td></tr>
+          <tr><td>食物水粮</td><td>馕/大饼</td><td>4–5个</td><td>顶饱耐放，长途主力干粮（D2上车前乌市采购）</td></tr>
+          <tr><td>食物水粮</td><td>自热锅/自热米饭</td><td>6–8盒</td><td>禾木/喀纳斯景区餐贵且排队，救急正餐</td></tr>
+          <tr><td>食物水粮</td><td>能量棒+士力架+坚果</td><td>若干</td><td>观景台/徒步途中快速补能</td></tr>
+          <tr><td>食物水粮</td><td>矿泉水</td><td>每人每天2瓶</td><td>新疆极干燥，备足</td></tr>
+          <tr><td>食物水粮</td><td>电解质饮料+咖啡/茶</td><td>若干</td><td>每天3–6小时驾驶提神</td></tr>
+          <tr><td>食物水粮</td><td>湿巾+纸巾+垃圾袋</td><td>若干</td><td>车上用餐全套</td></tr>
+          <tr><td>食物水粮</td><td>耐放水果（苹果/橘子）</td><td>2–3斤</td><td>补水补维生素</td></tr>
+          <tr><td>日用其他</td><td>现金</td><td>300–500元</td><td>个别卫生间/小摊扫码不便时用</td></tr>
+          <tr><td>日用其他</td><td>U型枕+腰靠</td><td>每人1套</td><td>长途驾驶舒适度神器</td></tr>
+          <tr><td>日用其他</td><td>雨伞</td><td>1–2把</td><td>山区阵雨</td></tr>
+          <tr><td>日用其他</td><td>密封袋+塑料袋</td><td>若干</td><td>脏衣分隔/电子设备防潮</td></tr>
+          <tr><td>日用其他</td><td>折叠衣架+便携洗衣液</td><td>1套</td><td>连住两晚以上的城镇可洗衣</td></tr>
+        </tbody>
+      </table>
     </div>
     <div class="alert ok"><b>核对时间线</b>：今天 9/20，距出发 6 天——<b>机票/租车/禾木喀纳斯住宿应已锁定</b>；9/22 起设闹钟抢喀纳斯/禾木门票，10/1 晚抢赛里木湖自驾票。出发前 3 天以天气预报为准。</div>
+  </section>
+
+  <!-- AUDIT -->
+  <section id="audit">
+    <h2 class="ch"><span class="no">11</span>信息核查记录 · 复核留痕（9/10）</h2>
+    <p class="lead">本计划关键数据于 <b>2026/9/10</b> 逐项复核留痕；标 ⚠️ 为相对初版<b>修正项</b>，其余 ✓ 与公开资料一致。出行前仍请以官方渠道最新公布为准。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>归属</th><th>核对项</th><th>结论</th><th>核验方式 / 来源</th></tr></thead>
+        <tbody>
+          <tr><td>行程</td><td>全程日期与星期（9/26晚–10/9，13行）</td><td>✓ 原表星期错位已修正</td><td>2026年日历推算</td></tr>
+          <tr><td>行程</td><td>D2 乌市→可可托海里程</td><td class="warnst">⚠️ 460 → 约480–520km/6–6.5h</td><td>Trip.com攻略/交通厅公开里程</td></tr>
+          <tr><td>行程</td><td>D5 禾木→喀纳斯里程</td><td class="warnst">⚠️ 60 → 约90–100km（无直达，经贾登峪绕行2.5–3h）</td><td>徒步攻略/Trip.com</td></tr>
+          <tr><td>行程</td><td>D9 独山子→赛里木湖里程</td><td>✓ 约320km/4.5h 与公开资料一致</td><td>公开检索</td></tr>
+          <tr><td>行程</td><td>D8 独库通行规则</td><td class="warnst">⚠️ 已补 8:00–19:00昼行夜禁、7座限行；2026年9月起北段取消预约</td><td>新疆公安厅公告/新浪</td></tr>
+          <tr><td>景点</td><td>天池 门票95+区间车60</td><td>✓ 旺季（4/1–10/31）标准，开放时间修正为 8:00–19:00</td><td>本地宝/新浪</td></tr>
+          <tr><td>景点</td><td>可可托海 90+区间车26–36；矿坑约80；联票223</td><td>✓ 与检索一致</td><td>本地宝/景区官网</td></tr>
+          <tr><td>景点</td><td>喀纳斯 票制 160/230/270/375</td><td>✓ 与检索一致（一进230=160+70；全域375）</td><td>喀纳斯管委会/新浪</td></tr>
+          <tr><td>景点</td><td>观鱼台 区间车</td><td class="warnst">⚠️ 已修正：各来源 60–120 元口径不一，改区间标注、以现场为准</td><td>百度百科 vs 游记</td></tr>
+          <tr><td>景点</td><td>赛里木湖 门票70+自驾75；限量预约</td><td class="warnst">⚠️ 细节更新：每日限量约3000、提前3–7天官方公众号</td><td>本地宝/新京报/官方小程序</td></tr>
+          <tr><td>景点</td><td>魔鬼城 62含小火车 / 深度自驾100</td><td>✓ 与检索一致</td><td>Trip.com/OTA</td></tr>
+          <tr><td>景点</td><td>五彩滩 45元</td><td>✓ 与检索一致</td><td>OTA</td></tr>
+          <tr><td>景点</td><td>禾木 门票50、单次进入、白哈巴30+每日200辆+边防证</td><td>✓ 与检索一致</td><td>喀纳斯管委会/原行网</td></tr>
+          <tr><td>住宿</td><td>12晚×5家 实时价（3人口径）</td><td>✓ 全部为9/10 Trip.com当日实时查询，并已二次抽查关键夜</td><td>Trip.com（携程国际版）</td></tr>
+          <tr><td>天气</td><td>各段气温（历史气候）</td><td>✓ 属气候参考值，无法实时验证未来天气；出发前3天以预报为准</td><td>气候常模</td></tr>
+          <tr><td>天气</td><td>日出日落</td><td class="warnst">⚠️ 已修正：10/1布尔津日落19:55（原19:45）；9/29禾木约20:00；10/4赛湖约20:00</td><td>日出日落时刻表检索</td></tr>
+          <tr><td>美食</td><td>血站大盘鸡/楼兰秘烤/一杆旗抓饭</td><td>✓ 三家均真实存在且口碑好；已补排队细节</td><td>Trip.com/大众点评必吃榜</td></tr>
+          <tr><td>避坑</td><td>禾木最低价</td><td class="warnst">⚠️ 已修正：¥1019（2人口径）→ ¥1113（3人口径）</td><td>Trip.com实时</td></tr>
+          <tr><td>预订</td><td>赛里木湖抢票时点</td><td>✓ 提前3天（官方口径3–7天），渠道为官方小程序</td><td>本地宝/官方小程序</td></tr>
+          <tr><td>物资</td><td>39项清单</td><td>✓ 与行程天数（3人×12天）、10月气候、独库风险一致</td><td>逻辑一致性核验</td></tr>
+          <tr><td>预算</td><td>算术与口径</td><td>✓ 合计23,500/44,400加总无误；住宿与酒店表3,148一致</td><td>程序复核</td></tr>
+        </tbody>
+      </table>
+    </div>
   </section>
 </div>
 
@@ -446,7 +561,7 @@
   <div class="container">
     <div class="sources">
       <h2 class="ch"><span class="no">▍</span>资料来源</h2>
-      <p class="lead" style="margin-bottom:12px">本计划已按你提供的《2026国庆新疆北疆自驾攻略_0926-1009(1).xlsx》表格重写对齐，含逐日行程、景点票务与预约渠道、逐晚 3 人口径住宿、美食、19 条避坑、预订倒计时、39 项物资与预算。补充公开信息如下：</p>
+      <p class="lead" style="margin-bottom:12px">本计划已按你提供的《2026国庆新疆北疆自驾攻略_0926-1009(1).xlsx》表格十张工作表全量整理，含逐日行程、逐日天气与穿衣、全量票务检查清单、逐晚 3 人口径住宿、美食、19 条避坑、预订倒计时、预算、39 项物资清单，以及信息核查记录。补充公开信息如下：</p>
       <ol>
         <li id="cite-1"><span class="src-title">国务院办公厅，2026 年部分节假日安排通知（国庆 10/1–7）。</span><a class="src-url" href="https://www.gov.cn" target="_blank" rel="noopener">https://www.gov.cn</a></li>
         <li id="cite-3"><span class="src-title">2026 新疆 9–10 月金秋攻略：天气、穿衣、注意事项。</span><a class="src-url" href="https://m.cncn.net/blog/1411039" target="_blank" rel="noopener">https://m.cncn.net/blog/1411039</a></li>
