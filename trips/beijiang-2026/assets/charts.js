@@ -11,7 +11,7 @@
 
   var labelStyle = { color: '#fff', fontSize: 12 };
 
-  // --- Budget (horizontal bar, per-person, low-estimate of 3-person sharing) ---
+  // --- Budget (horizontal bar, per-person, low-estimate shared by 4) ---
   var budgetEl = document.getElementById('budget-chart');
   if (budgetEl) {
     var chart1 = echarts.init(budgetEl, null, { renderer: 'svg' });
@@ -31,13 +31,13 @@
         type: 'bar',
         data: [
           { value: 1800, itemStyle: { color: accent } },
-          { value: 1467, itemStyle: { color: gold } },
-          { value: 600, itemStyle: { color: accent2 } },
-          { value: 1067, itemStyle: { color: accent + 'cc' } },
+          { value: 1100, itemStyle: { color: gold } },
+          { value: 450, itemStyle: { color: accent2 } },
+          { value: 1625, itemStyle: { color: accent + 'cc' } },
           { value: 1100, itemStyle: { color: gold + 'cc' } },
           { value: 1300, itemStyle: { color: accent2 + 'cc' } },
-          { value: 167, itemStyle: { color: muted } },
-          { value: 333, itemStyle: { color: muted } }
+          { value: 125, itemStyle: { color: muted } },
+          { value: 250, itemStyle: { color: muted } }
         ],
         label: { show: true, position: 'right', color: ink, fontSize: 12, formatter: '{c}' },
 
