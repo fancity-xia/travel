@@ -9,5 +9,16 @@
     "period": "2026.09.26 – 10.09",
     "people": "4 人自驾(1老·2新·1不开车) · 坦克 300",
     "url": "trips/beijiang-2026/index.html"
+  },
+  {
+    "slug": "danxiashan-2026",
+    "title": "丹霞山日落日出自驾 · 2天1夜",
+    "subtitle": "深圳盐田往返 约760km 周末游",
+    "cover": "trips/danxiashan-2026/assets/hero_2560x1440.jpg",
+    "route": "阳元山 · 细美寨日落 · 长老峰日出 · 翔龙湖 · 锦江",
+    "days": "2 天 1 夜",
+    "period": "2026.12.19 – 12.20",
+    "people": "4–5 人朋友自驾",
+    "url": "trips/danxiashan-2026/index.html"
   }
 ]
